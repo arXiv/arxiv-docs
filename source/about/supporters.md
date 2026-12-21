@@ -11,7 +11,7 @@ Interested in supporting arXiv and expanding the possibilities of open science? 
 
 1. Fastly
 1. Google
-1. Qube Research & Technology (QRT)
+1. Qube Research & Technologies (QRT)
 
 ## Silver Sponsors
 
