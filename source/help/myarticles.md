@@ -6,7 +6,7 @@ your articles on your website, using the magic of JSON and Atom. To the
 right of this paragraph you should see an example of what this provides
 for arXiv user [Simeon Warner](https://arxiv.org/a/0000-0002-7970-7855).
 If you would like to use this functionality, you will need to [link an
-ORCID identifier](https://arxiv.org/user/confirm_orcid_id) to your arXiv user account
+ORCID identifier](https://arxiv.org/user-account/link-orcid) to your arXiv user account
 **or** create an arXiv public [author identifier](author_identifiers.md).
 The quickstart section below will get you up and running rapidly;
 complete details follow the quickstart.

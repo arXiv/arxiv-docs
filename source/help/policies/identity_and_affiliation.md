@@ -21,7 +21,7 @@ Linking your ORCID to your arXiv account is recommended to connect your arXiv pa
 
 ![ORCID logo](../../assets/orcid-logo.png){.margin5 align="left" width="20" role="presentation"}
 
-**[Link my arXiv account with ORCID](https://arxiv.org/user/confirm_orcid_id)**
+**[Link my arXiv account with ORCID](https://arxiv.org/user-account/link-orcid)**
 
 
 
