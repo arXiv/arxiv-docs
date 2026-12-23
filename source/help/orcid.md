@@ -15,7 +15,7 @@ page](https://arxiv.org/user).
 
 ![ORCID logo](../assets/orcid-logo.png){.margin5 align="left" width="20" role="presentation"}
 
-**[Link my arXiv account with ORCID](https://arxiv.org/user/confirm_orcid_id)**
+**[Link my arXiv account with ORCID](https://arxiv.org/user-account/link-orcid)**
 
 arXiv will use ORCID iDs in preference to the internal [arXiv author
 identifiers](author_identifiers.md) in order to facilitate better data

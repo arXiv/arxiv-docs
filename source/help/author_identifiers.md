@@ -33,7 +33,7 @@ The services we offer based on author identifiers are:
 
 The above pages and [`myarticles` widget](myarticles.md) are now also
 accessible via an [ORCID identifier](orcid.md), if you have [linked
-an ORCID identifier to your arXiv user account](https://arxiv.org/user/confirm_orcid_id),
+an ORCID identifier to your arXiv user account](https://arxiv.org/user-account/link-orcid),
 e.g.:
 
 -   <https://arxiv.org/a/0000-0002-7970-7855>
@@ -48,7 +48,7 @@ services and tools that operate over multiple repositories, or combine
 data from multiple sources.
 
 If you have authored articles on arXiv you may **[link your ORCID
-identifier](https://arxiv.org/user/confirm_orcid_id)** or **[create an arXiv author
+identifier](https://arxiv.org/user-account/link-orcid)** or **[create an arXiv author
 identifier](https://arxiv.org/set_author_id)** to use with the services listed above.
 
 ### Technical details
@@ -74,7 +74,7 @@ identifier](https://arxiv.org/set_author_id)** to use with the services listed a
     lowercasing, stripping accents and removing any remaining characters
     not in the set a-z.
 -   Linking an ORCID identifier to your arXiv user account is done [via
-    the user account page](https://arxiv.org/user/confirm_orcid_id), and is shown on the
+    the user account page](https://arxiv.org/user-account/link-orcid), and is shown on the
     [user account page](https://arxiv.org/user) once linked.
 -   The current opt-in to create an arXiv author identifier is done
     through the [create an author identifier](https://arxiv.org/set_author_id) page,
