@@ -13,7 +13,7 @@ More information on [arXiv's leadership team](leadership_team.md).
 
 - Kat Boboris, Communications and Membership Manager
 
-## Editorial & User Support Team
+## Editorial and User Support Team
 
 - Talia Arthur, Associate Production Editor
 - Amanda Bartley, Senior User Support Specialist

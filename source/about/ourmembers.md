@@ -211,7 +211,7 @@ Frequent Submitters are members whose researchers frequently submit scholarly ar
 1. Washington University in St. Louis (USA)
 1. Weizmann Institute of Science (Israel)
 
-## Regular Submitters & Community
+## Regular Submitters and Community
 
 Regular Submitters are members whose researchers regularly submit scholarly articles to arXiv. Community members are institutions who primarily use arXiv for reading articles, rather than submitting, or who may be resource-limited, but would still like to give to arXiv.
 

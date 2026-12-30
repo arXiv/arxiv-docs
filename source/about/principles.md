@@ -6,7 +6,7 @@ _Note: New [operational guidelines](governance/operational_guidelines.md) have b
 
 March 28, 2012
 
-## 1. General & Editorial Principles
+## 1. General and Editorial Principles
 
 1.1. arXiv provides an open-access repository of scientific research to authors and researchers
 worldwide.
