@@ -22,7 +22,7 @@ Our unified message is: *arXiv is a place of connection, linking together people
 2. Logo use is limited to acknowledgement of the user of arXiv's API or data from the arXiv corpus.
 3. The use of the name “arXiv” or “arXiv.org,” in non-arXiv organization names implying or tending to imply some official connection with arXiv, is prohibited.
 
-###For members & affiliates
+###For members and affiliates
 1. We encourage members and affiliates to acknowledge arXiv with the statement: ​“Proud supporter of arXiv.”
 2. arXiv’s logo may be used for the purposes of acknowledging the relationship while the membership or affiliation is active.
 3. Use of arXiv’s logo must follow our [visual guidelines](logos.md).

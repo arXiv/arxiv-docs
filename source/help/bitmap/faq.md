@@ -46,7 +46,7 @@ The **JPEG** format is specially designed for photographic images with
 many colors, such as astronomical images, plates, etc. The **GIF** and **PNG** 
 formats can be used for images with sharp edges
 or fine detail -- they provide lossless compression, and work well with
-color, greyscale, and black & white images.
+color, greyscale, and black and white images.
 
 Note that JPEG and GIF can be directly wrapped into level 2 PostScript
 while preserving the compression see
